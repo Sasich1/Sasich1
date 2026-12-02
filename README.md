@@ -1,4 +1,4 @@
-<a href="https://octodex.github.com/inspectocat/"><img align="right" width="145" src="https://octodex.github.com/images/inspectocat.jpg" alt="Inspectocat ищет причину неисправности"></a>
+![Иллюстрация профиля](https://i.pinimg.com/736x/a5/a1/6b/a5a16bde2497ef5ea7728a130de2709e.jpg)
 
 # Йоу, я Глебас
 
