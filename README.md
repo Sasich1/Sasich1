@@ -1,16 +1,14 @@
-## Hi there 👋
+<a href="https://octodex.github.com/inspectocat/"><img align="right" width="145" src="https://octodex.github.com/images/inspectocat.jpg" alt="Inspectocat ищет причину неисправности"></a>
 
-<!--
-**Sasich1/Sasich1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Йоу, я Глебас
 
-Here are some ideas to get you started:
+Учусь в Колледже связи № 54 и разрабатываю электронные устройства под именем **GLEBAS HARDWARE**. Больше всего люблю момент, когда сигнал, который я нарисовал на схеме, наконец вижу на осциллографе.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+В **Altium Designer** рисую схемы и развожу печатные платы. На **C++** пишу прошивки для микроконтроллеров **AVR**. Если плата молчит, первым делом проверяю питание. У прошивки пока есть алиби.
+
+## Чемпионат «Профессионалы» · Электроника
+
+В 2026 году я представлял Москву в компетенции **«Электроника»**.
+
+- **1-е место** — региональный этап «Московские профессионалы».
+- **2-е место** — итоговый (межрегиональный) этап в Свердловской области.
