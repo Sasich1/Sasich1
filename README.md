@@ -1,4 +1,4 @@
-![Иллюстрация профиля](https://i.pinimg.com/736x/a5/a1/6b/a5a16bde2497ef5ea7728a130de2709e.jpg)
+<img width="896" height="226" alt="glebas-signals" src="https://github.com/user-attachments/assets/107e12e1-4c8e-449b-b0a6-057edd4b9fdc" />
 
 # Йоу, я Глебас
 
