@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./glebas-dark.gif">
-  <source media="(prefers-color-scheme: light)" srcset="./glebas-light.gif">
-  <img src="./glebas-light.gif" width="960"
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sasich1/Sasich1/36fa58b9be94ab320580e3beb84b89c891b09371/glebas-dark.gif">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sasich1/Sasich1/36fa58b9be94ab320580e3beb84b89c891b09371/glebas-light.gif">
+  <img src="https://raw.githubusercontent.com/Sasich1/Sasich1/36fa58b9be94ab320580e3beb84b89c891b09371/glebas-light.gif" width="960"
        alt="Сигналы бегут навстречу друг другу и складываются в надпись GLEBAS">
 </picture>
 
