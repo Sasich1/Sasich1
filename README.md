@@ -1,4 +1,9 @@
-<img width="896" height="226" alt="glebas-signals" src="https://github.com/user-attachments/assets/107e12e1-4c8e-449b-b0a6-057edd4b9fdc" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./glebas-dark.gif">
+  <source media="(prefers-color-scheme: light)" srcset="./glebas-light.gif">
+  <img src="./glebas-light.gif" width="960"
+       alt="Сигналы бегут навстречу друг другу и складываются в надпись GLEBAS">
+</picture>
 
 # Йоу, я Глебас
 
