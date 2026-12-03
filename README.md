@@ -1,9 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./glebas-dark.gif">
-  <source media="(prefers-color-scheme: light)" srcset="./glebas-light.gif">
-  <img src="./glebas-light.gif" width="960"
-       alt="Сигналы бегут навстречу друг другу и складываются в надпись GLEBAS">
-</picture>
+
 
 # Йоу, я электронщик 
 
